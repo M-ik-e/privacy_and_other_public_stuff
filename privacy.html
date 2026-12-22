@@ -63,7 +63,7 @@
   <body>
     <main>
       <h1>Privacy policy</h1>
-      <p class="updated">The Last Errand · 22 December 2026</p>
+      <p class="updated">The Last Errand · 23 December 2026</p>
 
       <h2>The Last Errand</h2>
       <p>
@@ -130,9 +130,9 @@
         The two store ads stay available.
       </p>
       <p>
-        On the Google Play build, ads use Google AdMob with mediation partners Facebook, Vungle, Mintegral, and
-        Unity Ads. On the RuStore build, ads use Yandex Mobile Ads. On a web portal, ads can use the Playgama
-        bridge or the portal’s own ads.
+        On the Google Play build, ads use CAS.AI mediation with Yandex, AdMob, AppLovin, Unity Ads, and Mintegral.
+        On the RuStore build, ads use Yandex Mobile Ads. On a web portal, ads can use the Playgama bridge or the
+        portal’s own ads.
       </p>
       <p>
         Those ad services may collect device identifiers, IP address, and ad interaction data under their own
@@ -149,6 +149,43 @@
       <p>
         The game does not require an account to play. It does not run a first-party analytics or crash SDK. It
         does not ask for location, contacts, photos, or microphone access.
+      </p>
+
+      <h2>Retention</h2>
+      <p>
+        Play state on this device stays until you clear the browser or app storage, or uninstall the game. The
+        game does not set a timed expiry for that local save.
+      </p>
+      <p>
+        The Appwrite account, including a guest account, and the cloud save stay until that account is deleted.
+        The game does not set a shorter cloud retention period. A signed-in name and email stay on that Appwrite
+        account until deletion.
+      </p>
+      <p>
+        Store purchases stay with the store account under that store’s rules. Ad services keep device
+        identifiers, IP address, and ad interaction data under their own policies. This game does not keep a
+        separate copy of that ad data and does not set a retention period for those services.
+      </p>
+
+      <h2>Account deletion</h2>
+      <p>
+        The game creates an Appwrite account, including an anonymous guest account. Settings includes Delete account.
+        The first tap arms the control. The second tap deletes the Appwrite cloud save and the Appwrite
+        account, then opens a new guest session. Local stars, cleared levels, notes, cutaways, tutorials, and
+        meetings on this device are cleared so they cannot upload again. Store purchases stay with the store
+        account.
+      </p>
+      <p>
+        If deletion cannot finish, the game leaves the Appwrite account in place and does not report that it was
+        deleted.
+      </p>
+      <p>
+        A public page, <a href="./delete-account.html">delete-account.html</a>, explains the same steps for a
+        request made outside the game. Contact for a deletion question stays the placeholder until a publisher
+        contact is added:
+      </p>
+      <p class="placeholder">
+        Contact: [PLACEHOLDER: publisher contact is not in this repository. Replace this line before publishing.]
       </p>
     </main>
   </body>
