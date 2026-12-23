@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#141821" />
-    <meta name="description" content="Privacy policy for The Last Errand." />
+    <meta name="description" content="Privacy policy for The Last Errand on Google Play." />
     <title>Privacy policy — The Last Errand</title>
     <style>
       :root {
@@ -63,12 +63,12 @@
   <body>
     <main>
       <h1>Privacy policy</h1>
-      <p class="updated">The Last Errand · 23 December 2026</p>
+      <p class="updated">The Last Errand · Google Play · 24 December 2026</p>
 
       <h2>The Last Errand</h2>
       <p>
-        This privacy policy describes how The Last Errand handles information when you play. The game can be
-        played as a guest. A login is not required.
+        This privacy policy describes how The Last Errand handles information when you play. A login in the game
+        is not required.
       </p>
       <p>
         The publisher legal name, postal address, and contact email are not stored in the game repository.
@@ -88,40 +88,20 @@
         steps, bought time, and No forced ads stay.
       </p>
 
-      <h2>Cloud progress with Appwrite</h2>
+      <h2>Google account</h2>
       <p>
-        Except on portal builds that keep their own save, the game opens an Appwrite session so progress can
-        sync. A guest session is anonymous. The Appwrite account id is the save document id.
+        This Google Play build uses the Google account. The game does not create a separate account and does not
+        keep a cloud save of its own.
       </p>
       <p>
-        The cloud document stores progress: stars, finished levels, hardcore clears, notes, cutaways, tutorials,
-        meetings, reset epoch, and the interstitial clear count, plus an updated-at time. The endpoint is
-        https://tor.cloud.appwrite.io/v1.
+        Purchases stay with the Google account. Google Play Billing handles payment. The game does not collect or
+        store card numbers.
       </p>
-      <p>
-        Wallet items such as hints, undos, the No forced ads flag, language, look, gear, lives, and the device
-        display name stay on this device and are not the Appwrite progress payload.
-      </p>
-
-      <h2>Optional Google or Yandex sign-in</h2>
-      <p>
-        You may sign in with Google or Yandex so progress can merge on another device. Sign-in is optional. Guest
-        play continues without it.
-      </p>
-      <p>
-        A signed-in account can expose an account id, a name, and an email address from that provider. Sign-in
-        does not grant or remove a store purchase. Purchases stay with the store account.
-      </p>
-      <p>On the native app, sign-in returns through lasterrand://auth.</p>
 
       <h2>Purchases</h2>
       <p>
-        Purchases stay with the store account: Google Play, RuStore, or the web portal. The game does not collect
-        or store card numbers.
-      </p>
-      <p>
-        Google Play Billing, RuStore Pay, or the portal checkout handles payment. After a purchase, the game keeps
-        the granted hints, undos, or No forced ads on this device and restores owned items from the store account.
+        Purchases stay with the Google account. After a purchase, the game keeps the granted hints, undos, or No
+        forced ads on this device and restores owned items from the Google account.
       </p>
 
       <h2>Ads</h2>
@@ -131,8 +111,6 @@
       </p>
       <p>
         On the Google Play build, ads use CAS.AI mediation with Yandex, AdMob, AppLovin, Unity Ads, and Mintegral.
-        On the RuStore build, ads use Yandex Mobile Ads. On a web portal, ads can use the Playgama bridge or the
-        portal’s own ads.
       </p>
       <p>
         Those ad services may collect device identifiers, IP address, and ad interaction data under their own
@@ -142,13 +120,13 @@
       <h2>Other network requests</h2>
       <p>
         The web page can load fonts from Google Fonts (fonts.googleapis.com). The game needs a network connection
-        for cloud progress, sign-in, ads, and store checkout.
+        for ads and Google Play checkout.
       </p>
 
       <h2>What this game does not do</h2>
       <p>
-        The game does not require an account to play. It does not run a first-party analytics or crash SDK. It
-        does not ask for location, contacts, photos, or microphone access.
+        The game does not require a login to play. It does not run a first-party analytics or crash SDK. It does
+        not ask for location, contacts, photos, or microphone access.
       </p>
 
       <h2>Retention</h2>
@@ -157,27 +135,19 @@
         game does not set a timed expiry for that local save.
       </p>
       <p>
-        The Appwrite account, including a guest account, and the cloud save stay until that account is deleted.
-        The game does not set a shorter cloud retention period. A signed-in name and email stay on that Appwrite
-        account until deletion.
-      </p>
-      <p>
-        Store purchases stay with the store account under that store’s rules. Ad services keep device
-        identifiers, IP address, and ad interaction data under their own policies. This game does not keep a
-        separate copy of that ad data and does not set a retention period for those services.
+        The Google account and Google Play purchases stay with Google under Google’s rules. Ad services keep
+        device identifiers, IP address, and ad interaction data under their own policies. This game does not keep
+        a separate copy of that ad data and does not set a retention period for those services.
       </p>
 
       <h2>Account deletion</h2>
       <p>
-        The game creates an Appwrite account, including an anonymous guest account. Settings includes Delete account.
-        The first tap arms the control. The second tap deletes the Appwrite cloud save and the Appwrite
-        account, then opens a new guest session. Local stars, cleared levels, notes, cutaways, tutorials, and
-        meetings on this device are cleared so they cannot upload again. Store purchases stay with the store
-        account.
+        This Google Play build does not create a game account. Local play state is removed when you clear app
+        storage or uninstall the game. Reset progress clears stars, locks, and each level’s free undo.
       </p>
       <p>
-        If deletion cannot finish, the game leaves the Appwrite account in place and does not report that it was
-        deleted.
+        The Google account is managed by Google. Delete that Google account with Google. Purchases stay with the
+        Google account under Google Play’s rules.
       </p>
       <p>
         A public page, <a href="./delete-account.html">delete-account.html</a>, explains the same steps for a
